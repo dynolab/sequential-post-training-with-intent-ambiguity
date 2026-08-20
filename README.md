@@ -20,7 +20,11 @@ dvc remote modify storage endpointurl https://storage.yandexcloud.net
 dvc remote modify storage access_key_id YOUR_ACCESS_KEY_ID
 dvc remote modify storage secret_access_key YOUR_SECRET_ACCESS_KEY
 ```
-4. Use git to commit lightweight sources and reports in `code/` and `progress/` and use dvc to commit heavy files in `data/`.
+4. Pull data via dvc
+```bash
+dvc pull
+```
+5. Use git to commit lightweight sources and reports in `code/` and `progress/` and use dvc to commit heavy files in `data/`.
 
 ⚠️  DO NOT commit your `.dvc/config`
 
