@@ -89,6 +89,7 @@ The three ToolBench datasets from data spec 02 (A = Finance, B = Communication, 
 
 - Training code in `code/sft_lora_pipeline`: Reusable SFT/LoRA pipeline supporting single-dataset SFT, sequential fine-tuning, and joint training on any dataset pair
 - Evaluation harness in `code/sft_lora_pipeline`: tool accuracy, argument accuracy, JSON validity, semantic error classification
+- LoRA adapters in `data/baseline_sequential_sft`
 - Results tables in `progress/03-baseline-sequential-sft/results.json`: 3 values (per seed) for all metrics across all evaluation conditions (per-dataset, per-transition, per-dataset-pair) × 3 models
 - Report: `progress/03-baseline-sequential-sft/report.md` summarising SFT/LoRA configurations, training pitfalls and finally findings, including explicit answers to RQ1.1 and RQ2.1
 
